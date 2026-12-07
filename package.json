@@ -1,0 +1,20 @@
+{
+	"name": "csvq",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"bin": {
+		"csvq": "src/cli.ts"
+	},
+	"scripts": {
+		"csvq": "bun src/cli.ts",
+		"test": "bun test",
+		"typecheck": "tsc --noEmit",
+		"lint": "biome check ."
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.6.10",
+		"@types/bun": "1.4.5",
+		"typescript": "7.0.2"
+	}
+}
